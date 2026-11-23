@@ -1040,6 +1040,29 @@ window.drops = {
             '7': [  ],
             '8': [  ],
         },
+
+        {
+            name: 'Land of Wano: Flower Capital',
+            dropID: 'story45',
+            shortName: 'Wano 2',
+            thumb: 2715,
+            global: true,
+            nakama: null,
+            completion: '5x Rainbow Gems',
+            gamewith: null,
+            '1': [],
+            '2': [],
+            '3': [],
+            '4': [2248, 2350, 2752],
+            '5': [],
+            '6': [],
+            '7': [],
+            '8': [],
+            '9': [],
+            '10': [3145, 3017],
+            '11': [],
+            '12': [],
+        },
     ],
 
 
@@ -3695,6 +3718,16 @@ window.drops = {
             nakama: null,
             gamewith: null,
             'Defeat Level Rewards': [ 4669 ],
+        },
+
+        {
+            name: 'Saintess Gunko',
+            dropID: 'pka41',
+            thumb: 4685,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Defeat Level Rewards': [ 4685 ],
         },
 
     ],
@@ -7834,6 +7867,16 @@ window.drops = {
             'Calm Sea': [ 3115, "4656-skull" ],
         },
 
+        {
+            name: 'Gaban',
+            dropID: 'treasuremap110',
+            thumb: 4670,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Calm Sea': [ "4670-skull" ],
+        },
+
     ],
 
     
@@ -8877,6 +8920,16 @@ window.drops = {
             nakama: null,
             gamewith: null,
             'Kizuna Exchange': [ "4662-skull" ]
+        },
+
+        {
+            name: 'Ace & Sabo',
+            dropID: 'kizuna86',
+            thumb: 4679,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Kizuna Exchange': [ "4672-skull", "4679-skull" ]
         },
 
     ],

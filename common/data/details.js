@@ -193881,8 +193881,87 @@ window.details = {
             }
         ]
     },
-    4669: {//5* PKA Mr. Ya
+    4669: {//5* PKA Gaban
         special: "Changes all orbs, including [BLOCK] orbs, into matching orbs, reduces Paralysis and Despair duration by 5 turns, reduces enemies' Damage Nullification duration by 1 turn, and inflicts all enemies with Weaken by 1.3x, by 1.625x instead if enemies are inflicted with Increase Damage Taken, for 1 turn. If your crew has 4+ [Roger Pirates] or [Elbaph Arc] characters, reduces enemies' [QCK] Resistance by -20% for 2 turns.",
+        specialName: "Impeding Legendary Figure",
+        sailor: {
+            base: "Boosts base ATK of Slasher characters by 150.",
+            level1: "Makes [QCK] orbs beneficial for all characters."
+        },
+        support: [
+            {
+                Characters: "[QCK] [Roger Pirates], [Elbaph Arc] characters",
+                description: [
+                    "Adds 3% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 4% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 5% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 6% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 7% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When you reach the 5th stage, activates supported character's Super Effect. When you reach the final stage, activates supported character's Special."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base RCV by 10",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 40",
+            "Boosts base ATK by 30",
+            "Acquire Potential 2: Critical Hit",
+            "Acquire 1 additional Socket slot",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 40",
+            "Reduce base Special Cooldown by 1 turn",
+            "LOCKED WITH KEY",
+            "Boosts base RCV by 10",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 100",
+            "Boosts base HP by 200",
+            "Boosts base RCV by 20",
+            "Acquire Potential 3: Enrage/Increase Damage Taken",
+            "Boosts base HP by 300",
+            "Boosts base ATK by 100",
+            "Acquire Sailor Ability 2: Makes crew's [QCK] slots have matching slot effects"
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 2 turns on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 4 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character"
+                ]
+            },
+            {
+                Name: "Critical Hit",
+                description: [
+                    "If you hit a PERFECT with this character, there is a 40% chance to deal 3% of this character's attack in extra damage",
+                    "If you hit a PERFECT with this character, there is a 50% chance to deal 4% of this character's attack in extra damage",
+                    "If you hit a PERFECT with this character, there is a 60% chance to deal 5% of this character's attack in extra damage",
+                    "If you hit a PERFECT with this character, there is a 70% chance to deal 6% of this character's attack in extra damage",
+                    "If you hit a PERFECT with this character, there is a 80% chance to deal 7% of this character's attack in extra damage"
+                ]
+            },
+            {
+                Name: "Enrage/Increase Damage Taken",
+                description: [
+                    "Boosts base ATK by 50 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 75 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 100 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 150 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 200 the turn after taking damage and reduces Increase Damage Taken duration by 3 turns"
+                ]
+            }
+        ]
+    },
+    4670: {//5+ PKA Gaban
+        special: "Changes all orbs, including [BLOCK] orbs, into matching orbs, reduces Paralysis and Despair duration by 6 turns, reduces enemies' Damage Nullification duration by 2 turns, and inflicts all enemies with Weaken by 1.5x, by 1.875x instead if enemies are inflicted with Increase Damage Taken, for 1 turn. If your crew has 4+ [Roger Pirates] or [Elbaph Arc] characters, reduces enemies' QCK Resistance by -30% for 2 turns.",
         specialName: "Impeding Legendary Figure",
         sailor: {
             base: "Boosts base ATK of Slasher characters by 150.",
@@ -194210,6 +194289,1461 @@ window.details = {
                     "Reduces Special Use Limit duration by 2 turns",
                     "Reduces Special Use Limit duration by 3 turns"
                 ]
+            }
+        ]
+    },
+    4674: {//St. Killingham
+        captain: "Launches the following effects at start of fight: reduces Special Cooldown of [QCK] and Driven characters by 2 turns, and reduces VS Gauge and Switch Effect of [QCK] and Driven characters by 2. Boosts ATK of [QCK] and Driven characters by 5.5x, by 6x instead if they have a [QCK], [TND] or [RCV] orb, boosts HP of [QCK] and Driven characters by 1.3x, and makes [QCK], [TND] and [RCV] orbs beneficial for all characters. When tapping on this character with a [TND] orb, reduces enemies' Damage Nullification duration by 2 turns. If your crew has 4+ [World Government], [Holy Knights], [Mythical Zoan-type] or [Domi Reversi] characters, boosts ATK of [World Government], [Holy Knights], [Mythical Zoan-type] and [Domi Reversi] characters by 1.2x.",
+        special: "Deals 1,000,000 Fixed True damage, ignoring Normal Attack Only, to all enemies, and reduces enemies' Increased Defense duration by 10 turns. If HP is below 50% when the special is activated, boosts Tap Timing ATK of [QCK] and Driven characters by 2.5x, following a chain of 3 PERFECTs attacks, for 1 turn; otherwise, boosts Tap Timing ATK of [QCK] and Driven characters by 2.25x, following a chain of 3 PERFECTs attacks, for 1 turn. If your crew has 4+ [Holy Knights], [World Government] or [Mythical Zoan-type] characters or your crew has Saintess Gunko and Imu who have both used specials this turn, allows crew to stack 2 different Status ATK Boost buffs for 3 turns, and reduces enemies' Driven, Striker and Shooter Resistance by -25% for 1 turn.",
+        specialNotes: "Saintess Gunko (Imu Possessed) using a special fulfills both the Saintess Gunko and Imu part of the condition",
+        specialName: "Dream-Manifesting-Man Arriving at Elbaph",
+        sailor: {
+            base: "Reduces Bind and Paralysis duration completely on this character.",
+            level1: "Boosts base ATK, HP and RCV of Driven characters by 200, and makes [TND] orbs beneficial for Driven characters."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 4 of the following, excluding supports and counting only 1 per unit: [Holy Knights], [World Government], [Mythical Zoan-type], [Domi Reversi] characters",
+        superSpecial: "Changes all orbs, including [BLOCK] orbs, into [TND] orbs unless orbs are [QCK], adds 2.2x to chain multiplier for 1 turn, ignores Debuff Protection and delays all enemies by 1 turn, and transforms Driven characters into Super Driven characters.",
+        support: [
+            {
+                Characters: "[Elbaph Arc] characters",
+                description: [
+                    "Adds 10% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 12% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 13% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 14% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 15% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base RCV by 10",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 30",
+            "Boosts base HP by 30",
+            "Boosts base HP by 40",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 40",
+            "Boosts base HP by 40",
+            "Acquire Potential 2: Special Use Limit",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 20",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 50",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 50",
+            "Boosts base HP by 60",
+            "Boosts base HP by 60",
+            "Acquire Sailor Ability 2: Boosts Driven characters' base stats by 200, and makes their [TND] slots have matching slot effects",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 40",
+            "Boosts base ATK by 40",
+            "Acquire Potential 3: Last Tap",
+            "LOCKED WITH KEY",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base RCV by 50",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 200",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        lLimit: [
+            null,
+            null,
+            null,
+            null,
+            {
+                rSuperSpecial: true
+            }
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character",
+                    "Reduces Slot Bind duration by 7 turns on this character",
+                    "Reduces Slot Bind duration by 10 turns on this character"
+                ]
+            },
+            {
+                Name: "Special Use Limit",
+                description: [
+                    "Reduces Special Use Limit duration by 1 turn",
+                    "Reduces Special Use Limit duration by 1 turn",
+                    "Reduces Special Use Limit duration by 2 turns",
+                    "Reduces Special Use Limit duration by 2 turns",
+                    "Reduces Special Use Limit duration by 3 turns"
+                ]
+            },
+            {
+                Name: "Last Tap",
+                description: [
+                    "Obtain Last Tap Lv.1",
+                    "Obtain Last Tap Lv.2",
+                    "Obtain Last Tap Lv.3",
+                    "Obtain Last Tap Lv.4",
+                    "Obtain Last Tap Lv.5"
+                ]
+            }
+        ],
+        lastTap: {
+            condition: "On the last stage, on the turn this character's special is used",
+            description: [
+                "Further boosts Chain Multiplier Growth Rate by 1.1x, and boosts ATK against delayed enemies by 1.25x for 1 turn.",
+                "Further boosts Chain Multiplier Growth Rate by 1.15x, and boosts ATK against delayed enemies by 1.5x for 1 turn.",
+                "Further boosts Chain Multiplier Growth Rate by 1.2x, and boosts ATK against delayed enemies by 1.75x for 1 turn.",
+                "Further boosts Chain Multiplier Growth Rate by 1.25x, and boosts ATK against delayed enemies by 2x for 1 turn.",
+                "Further boosts Chain Multiplier Growth Rate by 1.3x, and boosts ATK against delayed enemies by 2.25x for 1 turn."
+            ]
+        }
+    },
+    4675: {//St. Sommers
+        captain: "Launches the following effects at start of fight: reduces Special Cooldown of [QCK] and Driven characters by 2 turns, and reduces VS Gauge and Switch Effect of [QCK] and Driven characters by 2. Boosts ATK of [QCK] and Driven characters by 5.5x, by 6x instead if they have a [QCK], [TND] or [RCV] orb, boosts HP of [QCK] and Driven characters by 1.3x, and makes [QCK], [TND] and [RCV] orbs beneficial for all characters. When tapping on this character with a [RCV] orb, reduces enemies' Damage Nullification duration by 2 turns. If your crew has 4+ [World Government], [Holy Knights], [Paramythia-type] or [Domi Reversi] characters, boosts ATK of [World Government], [Holy Knights], [Paramythia-type] and [Domi Reversi] characters by 1.2x.",
+        special: "Deals 15% of enemies' current HP in True damage to all enemies, and reduces enemies' Intimidation duration by 2 turns. If HP is above 51% when the special is activated, reduces crew's current HP by 50% crew's MAX HP, and up to 1 time per adventure, advances Special Cooldown of this character to MAX. If your crew has Status ATK Boost when the special is activated, increases boost effects of Status ATK Boost buffs by +0.25x; otherwise, boosts ATK against enemies inflicted with Increase Damage Taken by 2.5x for 3 turns. If your crew has 4+ [Holy Knights], [World Government] or [Paramythia-type] characters or your crew has Saintess Gunko and Imu who have both used specials this turn, activates HP Guard of 100% effect for 1 turn, and reduces enemies' [QCK] and [STR] Resistance by -25% for 1 turn.",
+        specialNotes: "Saintess Gunko (Imu Possessed) using a special fulfills both the Saintess Gunko and Imu part of the condition",
+        specialName: "Thorn-Man Arriving at Elbaph",
+        sailor: {
+            base: "Removes Blindness duration completely, and makes PERFECTs consume [RCV] orbs on this character.",
+            level1: "Boosts base ATK, HP and RCV of [QCK] characters by 200, and makes [RCV] orbs beneficial for [QCK] characters."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 4 of the following, excluding supports and counting only 1 per unit: [Holy Knights], [World Government], [Paramythia-type], [Domi Reversi] characters",
+        superSpecial: "Changes all orbs, including [BLOCK] orbs, into [RCV] orbs unless orbs are [QCK], ignores Debuff Protection and inflicts all enemies with Increase Damage Taken by 2.5x for 1 turn, and transforms [QCK] characters into Super [QCK] characters.",
+        support: [
+            {
+                Characters: "[Elbaph Arc] characters",
+                description: [
+                    "Adds 10% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 12% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 13% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 14% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 15% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base RCV by 10",
+            "Boosts base HP by 30",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 30",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 40",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 40",
+            "Boosts base HP by 40",
+            "Acquire Potential 2: Special Use Limit",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 50",
+            "Boosts base HP by 50",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 20",
+            "Boosts base RCV by 30",
+            "Acquire Sailor Ability 2: Boosts [QCK] characters' base stats by 200, and makes their [RCV] slots have matching slot effects",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 40",
+            "Boosts base ATK by 40",
+            "Acquire Potential 3: Super Tandem Boost",
+            "LOCKED WITH KEY",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 200",
+            "Boosts base RCV by 30",
+            "Boosts base ATK by 100",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        lLimit: [
+            null,
+            null,
+            null,
+            null,
+            {
+                rSuperSpecial: true
+            }
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character",
+                    "Reduces Slot Bind duration by 7 turns on this character",
+                    "Reduces Slot Bind duration by 10 turns on this character"
+                ]
+            },
+            {
+                Name: "Special Use Limit",
+                description: [
+                    "Reduces Special Use Limit duration by 1 turn",
+                    "Reduces Special Use Limit duration by 1 turn",
+                    "Reduces Special Use Limit duration by 2 turns",
+                    "Reduces Special Use Limit duration by 2 turns",
+                    "Reduces Special Use Limit duration by 3 turns"
+                ]
+            },
+            {
+                Name: "Super Tandem Boost",
+                description: [
+                    "Obtain Super Tandem Boost Lv.1",
+                    "Obtain Super Tandem Boost Lv.2",
+                    "Obtain Super Tandem Boost Lv.3",
+                    "Obtain Super Tandem Boost Lv.4",
+                    "Obtain Super Tandem Boost Lv.5"
+                ]
+            }
+        ],
+        superTandemBoost: {
+            characterCondition: [
+                "When a [World Government], [Elbaph Arc], [Celestial Dragon] or [Holy Knights] character performs Super Tandem",
+                "When a [World Government], [Elbaph Arc], [Celestial Dragon] or [Holy Knights] character performs Super Tandem",
+                "When a [World Government], [Elbaph Arc], [Celestial Dragon] or [Holy Knights] character performs Super Tandem",
+                "When a [World Government], [Elbaph Arc], [Celestial Dragon] or [Holy Knights] character performs Super Tandem",
+                "When a [World Government], [Elbaph Arc], [Celestial Dragon] or [Holy Knights] character performs Super Tandem"
+            ],
+            description: [
+                "Raises Boost Level of [World Government], [Elbaph Arc], [Domi Reversi], [Celestial Dragon] and [Holy Knights] characters by 1 for 1 turn.",
+                "Raises Boost Level of [World Government], [Elbaph Arc] and [Domi Reversi] characters by 1 for 1 turn, and raises Boost Level of [Celestial Dragon] and [Holy Knights] characters by 3 for 1 turn.",
+                "Raises Boost Level of [World Government], [Elbaph Arc] and [Domi Reversi] characters by 2 for 1 turn, and raises Boost Level of [Celestial Dragon] and [Holy Knights] characters by 4 for 1 turn.",
+                "Raises Boost Level of [World Government], [Elbaph Arc] and [Domi Reversi] characters by 3 for 1 turn, and raises Boost Level of [Celestial Dragon] and [Holy Knights] characters by 5 for 1 turn.",
+                "Raises Boost Level of [World Government], [Elbaph Arc] and [Domi Reversi] characters by 4 for 1 turn, and raises Boost Level of [Celestial Dragon] and [Holy Knights] characters by 6 for 1 turn."
+            ]
+        }
+    },
+    4676: {//Yamato
+        captain: "Reduces Special Cooldown of [INT] characters by 2 turns at the start of the fight, boosts ATK of [INT], Striker and Free Spirit characters by 5.5x, boosts HP of [INT], Striker and Free Spirit characters by 1.3x, changes [INT] orbs into [WANO] orbs, reduces Paralysis duration by 10 turns, and increases duration of any Chain Lock buffs applied by specials by 1 turn. If field has Territory: [INT], further boosts ATK of [INT] characters by 1.1x. If your crew has 2+ [Land of Wano Arc] or [Mythical Zoan-type] characters, further boosts ATK of Striker and Free Spirit characters by 1.1x.",
+        special: "Reduces ATK Down duration by 7 turns, sets Chain Boundaries to 3.5x and 50.0x for 1 turn, and changes all orbs, including [BLOCK] orbs, into matching orbs. If field has Territory: [INT] when the special is activated, boosts Crew Damage Reduction to ATK of all characters by 1x-2x, proportional to the strength of crew's Percent Damage Reduction buff, for 1 turn. If your crew has 3+ [Land of Wano Arc] or [Mythical Zoan-type] characters, reduces enemies' Damage Nullification duration by 3 turns, boosts ATK against enemies with reduced defense by 3.25x for 1 turn, and applies Territory: [INT] to the field for 3 turns.",
+        specialName: "Beast Dashing Through Onigashima",
+        sailor: {
+            base: "Boosts base ATK of [INT] and Striker characters by 100.",
+            level1: "Reduces Bind duration completely on this character."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: [Land of Wano Arc], [Mythical Zoan-type] characters",
+        superSpecial: "Allows all characters to perform Super Tandem with [INT] and [WANO] orbs for 1 turn, reduces damage received by 80% for 1 turn, ignores Debuff Protection and reduces the defense of all enemies by 100% for 2 turns, and transforms [INT] characters into Super [INT] characters.",
+        support: [
+            {
+                Characters: "[Land of Wano Arc] characters",
+                description: [
+                    "Adds 9% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 10% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 11% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 13% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV.",
+                    "Adds 15% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base RCV by 10",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base ATK by 10",
+            "Boosts base RCV by 10",
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 30",
+            "Boosts base RCV by 10",
+            "Boosts base HP by 30",
+            "Boosts base ATK by 20",
+            "Acquire Potential 2: Enrage/Increase Damage Taken",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 50",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Acquire Sailor Ability 2: Lets character completely evade Bind",
+            "Boosts base ATK by 40",
+            "Boosts base HP by 80",
+            "Boosts base RCV by 40",
+            "Boosts base HP by 80",
+            "Acquire Potential 3: Super Tandem Boost",
+            "LOCKED WITH KEY",
+            "Boosts base HP by 100",
+            "Boosts base ATK by 50",
+            "Boosts base RCV by 50",
+            "Boosts base HP by 100",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 100",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 4 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character",
+                    "Reduces Slot Bind duration by 7 turns on this character",
+                    "Reduces Slot Bind duration by 10 turns on this character"
+                ]
+            },
+            {
+                Name: "Enrage/Increase Damage Taken",
+                description: [
+                    "Boosts base ATK by 75 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 100 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 150 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 200 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 300 the turn after taking damage and reduces Increase Damage Taken duration by 3 turns"
+                ]
+            },
+            {
+                Name: "Super Tandem Boost",
+                description: [
+                    "Obtain Super Tandem Boost Lv.1",
+                    "Obtain Super Tandem Boost Lv.2",
+                    "Obtain Super Tandem Boost Lv.3",
+                    "Obtain Super Tandem Boost Lv.4",
+                    "Obtain Super Tandem Boost Lv.5"
+                ]
+            }
+        ],
+        superTandemBoost: {
+            characterCondition: [
+                "When a [Land of Wano Arc], [Mythical Zoan-type] or [Kozuki Clan] character performs Super Tandem",
+                "When a [Land of Wano Arc], [Mythical Zoan-type] or [Kozuki Clan] character performs Super Tandem",
+                "When a [Land of Wano Arc], [Mythical Zoan-type] or [Kozuki Clan] character performs Super Tandem",
+                "When a [Land of Wano Arc], [Mythical Zoan-type] or [Kozuki Clan] character performs Super Tandem",
+                "When a [Land of Wano Arc], [Mythical Zoan-type] or [Kozuki Clan] character performs Super Tandem"
+            ],
+            description: [
+                "Raises Boost Level of [Land of Wano Arc] and [Straw Hat Pirates] characters by 1 for 1 turn, and raises Boost Level of [Mythical Zoan-type] and [Kozuki Clan] characters by 2 for 1 turn.",
+                "Raises Boost Level of [Land of Wano Arc] and [Straw Hat Pirates] characters by 2 for 1 turn, and raises Boost Level of [Mythical Zoan-type] and [Kozuki Clan] characters by 3 for 1 turn.",
+                "Raises Boost Level of [Land of Wano Arc] and [Straw Hat Pirates] characters by 3 for 1 turn, and raises Boost Level of [Mythical Zoan-type] and [Kozuki Clan] characters by 4 for 1 turn.",
+                "Raises Boost Level of [Land of Wano Arc] and [Straw Hat Pirates] characters by 4 for 1 turn, and raises Boost Level of [Mythical Zoan-type] and [Kozuki Clan] characters by 5 for 1 turn.",
+                "Raises Boost Level of [Land of Wano Arc] and [Straw Hat Pirates] characters by 5 for 1 turn, and raises Boost Level of [Mythical Zoan-type] and [Kozuki Clan] characters by 6 for 1 turn."
+            ]
+        }
+    },
+    4677: {//Momo
+        special: "Reduces Special Cooldown of all characters by 2 turns, reduces Bind duration by 6 turns, and boosts Base ATK of [INT], Striker and Free Spirit characters by 1,250 for 3 turns. If your crew has 3+ [Land of Wano Arc] or [Kozuki Clan] characters, reduces enemies' Barrier duration by 2 turns. During Kizuna, when facing a [Land of Wano Arc] Mid Boss enemy, 3+ [Land of Wano Arc] characters are on the crew, and enemies Barrier and Percent Damage Reduction status has been completely removed since last enemy action, launches the following effect: deals 10,000,000 Fixed True damage, ignoring Normal Attack Only, to all enemies; if at least 1 enemy is defeated, this effect will not trigger enemies' defeat or interrupt actions.",
+        specialNotes: "The enemy must start with both Barrier and Percent Damage reduction for the damage effect to be activated.",
+        specialName: "Pink Dragon's Struggle",
+        sailor: {
+            base: "Restores Special Cooldown of this character by 3 turns when it is rewinded.",
+            level1: "Boosts base HP of all characters by 100."
+        },
+        support: [
+            {
+                Characters: "[Land of Wano Arc] characters",
+                description: [
+                    "Adds 6% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 7% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 8% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 9% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 10% of this character's base ATK to the supported character's base ATK."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base RCV by 10",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 30",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 30",
+            "Acquire 1 additional Socket slot",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 40",
+            "Boosts base ATK by 40",
+            "Acquire Sailor Ability 2: Boosts crew's base HP by 100",
+            "Boosts base ATK by 50",
+            "Reduce base Special Cooldown by 1 turn",
+            "Acquire Potential 2: Super Tandem"
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 2 turns on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 4 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character"
+                ]
+            },
+            {
+                Name: "Super Tandem",
+                description: [
+                    "Obtain Super Tandem Lv.1",
+                    "Obtain Super Tandem Lv.2",
+                    "Obtain Super Tandem Lv.3",
+                    "Obtain Super Tandem Lv.4",
+                    "Obtain Super Tandem Lv.5"
+                ]
+            }
+        ],
+        superTandem: {
+            characterCondition: [
+                "Your crew must consist of any 2 of the following, excluding supports and counting only 1 per unit: Yamato, Kozuki Oden, Kozuki Toki, Kozuki Hiyori (Komurasaki), Kin'emon, Okiku, Denjiro (Kyoshiro), Raizo, Ashura Doji (Shutenmaru), Dogstorm, Cat Viper, Kawamatsu, Izo",
+                "Your crew must consist of any 2 of the following, excluding supports and counting only 1 per unit: Yamato, Kozuki Oden, Kozuki Toki, Kozuki Hiyori (Komurasaki), Kin'emon, Okiku, Denjiro (Kyoshiro), Raizo, Ashura Doji (Shutenmaru), Dogstorm, Cat Viper, Kawamatsu, Izo",
+                "Your crew must consist of any 2 of the following, excluding supports and counting only 1 per unit: Yamato, Kozuki Oden, Kozuki Toki, Kozuki Hiyori (Komurasaki), Kin'emon, Okiku, Denjiro (Kyoshiro), Raizo, Ashura Doji (Shutenmaru), Dogstorm, Cat Viper, Kawamatsu, Izo",
+                "Your crew must consist of any 2 of the following, excluding supports and counting only 1 per unit: Yamato, Kozuki Oden, Kozuki Toki, Kozuki Hiyori (Komurasaki), Kin'emon, Okiku, Denjiro (Kyoshiro), Raizo, Ashura Doji (Shutenmaru), Dogstorm, Cat Viper, Kawamatsu, Izo",
+                "Your crew must consist of any 2 of the following, excluding supports and counting only 1 per unit: Yamato, Kozuki Oden, Kozuki Toki, Kozuki Hiyori (Komurasaki), Kin'emon, Okiku, Denjiro (Kyoshiro), Raizo, Ashura Doji (Shutenmaru), Dogstorm, Cat Viper, Kawamatsu, Izo"
+            ],
+            description: [
+                "Boosts Tandem ATK of [INT] characters by 1.1x for 1 turn.",
+                "Boosts Tandem ATK of [INT] characters by 1.2x for 1 turn.",
+                "Boosts Tandem ATK of [INT] characters by 1.35x for 1 turn.",
+                "Boosts Tandem ATK of [INT] characters by 1.5x for 1 turn.",
+                "Boosts Tandem ATK of [INT] characters by 1.75x for 1 turn."
+            ]
+        }
+    },
+    4678: {//Fuga
+        support: [
+            {
+                Characters: "[INT] Free Spirit [Land of Wano Arc] characters",
+                description: [
+                    "Adds 5% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains a Percent Damage Reduction buff, reduces enemies' Percent Damage Reduction duration by 1 turn. <b>[AUTO+]</b> When an enemy has a Barrier or when you reach the final stage, activates supported character's Special.",
+                    "Adds 7% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains a Percent Damage Reduction buff, reduces enemies' Percent Damage Reduction duration by 1 turn. <b>[AUTO+]</b> When an enemy has a Barrier or when you reach the final stage, activates supported character's Special.",
+                    "Adds 9% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains a Percent Damage Reduction buff, reduces enemies' Percent Damage Reduction duration by 2 turns. <b>[AUTO+]</b> When an enemy has a Barrier or when you reach the final stage, activates supported character's Special.",
+                    "Adds 10% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains a Percent Damage Reduction buff, reduces enemies' Percent Damage Reduction duration by 2 turns. <b>[AUTO+]</b> When an enemy has a Barrier or when you reach the final stage, activates supported character's Special.",
+                    "Adds 12% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains a Percent Damage Reduction buff, reduces enemies' Percent Damage Reduction duration by 3 turns. <b>[AUTO+]</b> When an enemy has a Barrier or when you reach the final stage, activates supported character's Special."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 50",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 100",
+            "Boosts base RCV by 40",
+            "Boosts base HP by 100",
+            "Boosts base ATK by 50"
+        ]
+    },
+    4679: {//6+ Ace & Sabo
+        captain: {
+            character1: "Boosts ATK of all characters by 4.75x, by 5x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [QCK] orbs beneficial for all characters, reduces Despair duration by 10 turns, and recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [QCK] orb, reduces enemies' [QCK] Resistance by -15% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.1x.",
+            character2: "Boosts ATK of all characters by 4.75x, by 5x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [DEX] orbs beneficial for all characters, reduces Special Bind duration by 10 turns, and recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [DEX] orb, reduces enemies' [DEX] Resistance by -15% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.1x.",
+            combined: "Boosts ATK of all characters by 5x, by 5.25x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [DEX] and [QCK] orbs beneficial for all characters, reduces Despair and Special Bind duration by 10 turns, and recovers 1.0x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [DEX] or [QCK] orb, reduces enemies' [DEX] and [QCK] Resistance by -15% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.1x."
+        },
+        special: "Reduces Bind, Despair and Special Bind duration by 5 turns, changes [BLOCK] orbs into matching orbs, and becomes Ace & Sabo for 3 turns. If your crew has Monkey D. Luffy as a member or supporting this character, boosts Orb Effects of Free Spirit and Shooter characters by 2.75x for 3 turns. Then boosts Orb Effects of Free Spirit and Shooter characters by 2.75x for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, boosts Base ATK of Free Spirit and Shooter characters by 1,500 for 1 turn.",
+        specialName: "Pursuing a Case While in Kimono",
+        sailor: {
+            character1: "Boosts base ATK, HP and RCV of all characters by 50.",
+            character2: "Boosts base ATK, HP and RCV of all characters by 50.",
+            combined: "Boosts base ATK, HP and RCV of all characters by 100.",
+            level1: "Reduces Special Bind duration completely on this character."
+        },
+        swap: {
+            base: "Boosts Color Affinity of all characters by 1.5x, allowing override, for 1 turn, and changes orbs of adjacent characters into matching orbs.",
+            super: "Boosts Color Affinity of all characters by 2.5x, allowing override, for 1 turn, and changes all orbs, including [BLOCK] orbs, into matching orbs.",
+            superTurns: 4
+        },
+        limit: [
+            "Boosts base ATK by 20",
+            "Boosts base ATK by 20",
+            "Boosts base ATK by 20",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base RCV by 5",
+            "Boosts base RCV by 5",
+            "Boosts base RCV by 5",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 10",
+            "Boosts base RCV by 10",
+            "Boosts base HP by 20",
+            "Boosts base HP by 30",
+            "Boosts base HP by 50",
+            "Acquire Potential 2: Pinch Healing",
+            "Boosts base RCV by 10",
+            "Boosts base RCV by 10",
+            "Boosts base RCV by 10",
+            "Boosts base HP by 50",
+            "Boosts base HP by 100",
+            "Boosts base ATK by 20",
+            "Boosts base ATK by 30",
+            "Boosts base RCV by 15",
+            "Boosts base RCV by 30",
+            "Acquire Sailor Ability 2: Lets character completely evade Special Bind",
+            "Boosts base HP by 100",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 30",
+            "Boosts base ATK by 30",
+            "Acquire Potential 3: Barrier Penetration",
+            "LOCKED WITH KEY",
+            "Boosts base ATK by 50",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 100",
+            "Boosts base HP by 100",
+            "Boosts base RCV by 25",
+            "Boosts base RCV by 50",
+            "Boosts base ATK by 100",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base HP by 150"
+        ],
+        lLimit: [
+            null,
+            {
+                rAbility: true
+            },
+            {
+                captain: {
+                    character1: "Boosts ATK of all characters by 5x, by 5.25x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [QCK] orbs beneficial for all characters, reduces Despair duration by 10 turns, and recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [QCK] orb, reduces enemies' [QCK] Resistance by -20% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.2x.",
+                    character2: "Boosts ATK of all characters by 5x, by 5.25x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [DEX] orbs beneficial for all characters, reduces Special Bind duration by 10 turns, and recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [DEX] orb, reduces enemies' [DEX] Resistance by -20% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.2x.",
+                    combined: "Boosts ATK of all characters by 5.25x, by 5.5x instead if they have a beneficial orb, boosts HP of all characters by 1.3x, makes [DEX] and [QCK] orbs beneficial for all characters, reduces Despair and Special Bind duration by 10 turns, and recovers 1.0x this character's RCV at the end of the turn for each time you hit a PERFECT. When tapping on this character with a [DEX] or [QCK] orb, reduces enemies' [DEX] and [QCK] Resistance by -20% for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, further boosts ATK [Whitebeard Pirates], [Revolutionary Army] and [Logia-type] by 1.2x."
+                }
+            },
+            {
+                rSpecial: true
+            },
+            {
+                special: {
+                    base: "Reduces Bind, Despair and Special Bind duration by 6 turns, changes [BLOCK] into matching orbs, and becomes Ace & Sabo for 3 turns. If your crew has Monkey D. Luffy as a member or supporting this character, boosts Orb Effects of Free Spirit and Shooter characters by 3x, can be enhanced up to 2 times, for 3 turns. Then boosts Orb Effects of Free Spirit and Shooter characters by 3x for 1 turn. If your crew has 3+ [Whitebeard Pirates], [Revolutionary Army] or [Logia-type] characters, boosts Base ATK of Free Spirit and Shooter characters by 2,000 for 1 turn, and increases boost effects of Orb Boost buffs by 1.2x (up to 6x), including effects activated in the same ability."
+                }
+            }
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 2 turns on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 4 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character"
+                ]
+            },
+            {
+                Name: "Pinch Healing",
+                description: [
+                    "If HP is below 10% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 15% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 20% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 30% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 50% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character"
+                ]
+            },
+            {
+                Name: "Barrier Penetration",
+                description: [
+                    "This character's normal attack will ignore barriers if HP is above 99% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 90% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 70% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 50% at the start of the turn",
+                    "This character's normal attack will ignore barriers"
+                ]
+            }
+        ]
+    },
+    4680: {//Robin
+        captain: "Reduces Special Cooldown of [PSY], Free Spirit and Striker characters by 2 turns at the start of the fight, boosts ATK of [Straw Hat Pirates], [Elbaph Arc] and [Paramythia-type] characters by 1.1x, boosts ATK of [PSY], Free Spirit and Striker characters by 5.25x, by 5.5x instead if they have a beneficial orb, boosts HP of [PSY], Free Spirit and Striker characters by 1.2x, makes [PSY] orbs beneficial for [PSY], Free Spirit and Striker characters, and reduces damage received by 20%. If there is a [STR] and [DEX] character in your crew, further boosts ATK of Free Spirit characters by 1.1x. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, reduces Despair duration by 10 turns.",
+        special: "Reduces Bind duration by 7 turns. If this character is Captain or Friend Captain or your Captain is a [STR] or [DEX] character, sets Chain Boundaries to 3.5x and 35.0x for 3 turns, and reduces Pain duration by 5 turns; sets Chain Boundaries to 3.25x and 35.0x for 1 turn otherwise. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, boosts Crew Damage Reduction to ATK of all characters by 1x-2x, proportional to the strength of crew's Percent Damage Reduction buff, for 1 turn, and increases boost effects of Base ATK Boost buffs by +500.",
+        specialName: "Cien Fleurs Craspedia",
+        sailor: {
+            base: "Boosts base ATK, HP and RCV of Free Spirit characters by 70, and makes [DEX] orbs beneficial for Free Spirit characters.",
+            level1: "Boosts base ATK of this character by 300 if this character is the last in the chain to attack."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 4 of the following, excluding supports and counting only 1 per unit: [Straw Hat Pirates], [Elbaph Arc], [Paramythia-type] characters",
+        superSpecial: "Reduces damage received by 90% for 1 turn, adds 1.6x to chain multiplier for 1 turn, and transforms [PSY] characters into Super [PSY] characters.",
+        support: [
+            {
+                Characters: "[PSY] Free Spirit [Straw Hat Pirates] characters",
+                description: [
+                    "Once per adventure, when the supported character uses their special, reduces Bind duration by 1 turn, and adds 0.3x to chain multiplier for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Bind duration by 1 turn, and adds 0.4x to chain multiplier for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Bind duration by 1 turn, and adds 0.5x to chain multiplier for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Bind duration by 1 turn, and adds 0.6x to chain multiplier for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Bind duration by 2 turns, and adds 0.8x to chain multiplier for 1 turn."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base HP by 30",
+            "Acquire Potential 1: Slot Bind",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 30",
+            "Boosts base RCV by 10",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 40",
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 40",
+            "Boosts base ATK by 20",
+            "Acquire Potential 2: Enrage/Increase Damage Taken",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base HP by 40",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 50",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 50",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 60",
+            "Acquire Sailor Ability 2: Boosts character's base ATK by 300 when attacking last out of all available characters",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 40",
+            "Boosts base ATK by 40",
+            "Boosts base HP by 80",
+            "Acquire Potential 3: Last Tap",
+            "LOCKED WITH KEY",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base RCV by 50",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 200",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        lLimit: [
+            null,
+            null,
+            null,
+            null,
+            {
+                rSuperSpecial: true
+            }
+        ],
+        potential: [
+            {
+                Name: "Slot Bind",
+                description: [
+                    "Reduces Slot Bind duration by 1 turn on this character",
+                    "Reduces Slot Bind duration by 3 turns on this character",
+                    "Reduces Slot Bind duration by 5 turns on this character",
+                    "Reduces Slot Bind duration by 7 turns on this character",
+                    "Reduces Slot Bind duration by 10 turns on this character"
+                ]
+            },
+            {
+                Name: "Enrage/Increase Damage Taken",
+                description: [
+                    "Boosts base ATK by 75 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 100 the turn after taking damage and reduces Increase Damage Taken duration by 1 turn",
+                    "Boosts base ATK by 150 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 250 the turn after taking damage and reduces Increase Damage Taken duration by 2 turns",
+                    "Boosts base ATK by 300 the turn after taking damage and reduces Increase Damage Taken duration by 3 turns"
+                ]
+            },
+            {
+                Name: "Last Tap",
+                description: [
+                    "Obtain Last Tap Lv.1",
+                    "Obtain Last Tap Lv.2",
+                    "Obtain Last Tap Lv.3",
+                    "Obtain Last Tap Lv.4",
+                    "Obtain Last Tap Lv.5"
+                ]
+            }
+        ],
+        lastTap: {
+            condition: "On the last stage, on the turn this character's special is used",
+            description: [
+                "Adds 0.2x of damage dealt by normal attacks of other Free Spirit characters this turn on top of the final damage.",
+                "Adds 0.4x of damage dealt by normal attacks of other Free Spirit characters this turn on top of the final damage.",
+                "Adds 0.6x of damage dealt by normal attacks of other Free Spirit characters this turn on top of the final damage.",
+                "Adds 0.8x of damage dealt by normal attacks of other Free Spirit characters this turn on top of the final damage.",
+                "Adds 1.0x of damage dealt by normal attacks of other Free Spirit characters this turn on top of the final damage."
+            ]
+        },
+        festStats: {
+            def: 126,
+            spd: 185,
+            style: "ATK"
+        },
+        festAttackPattern: [
+            "Normal Attack",
+            "Normal Attack",
+            "Power Attack",
+            "Full Attack"
+        ],
+        festAttackTarget: "Targets closest enemies",
+        festResistance: "Completely evades Action Bind, reduce damage taken from [INT] by 30％",
+        festAbility: [
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.2, RCV Up Lv.2; \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates Special CT Speed Up Lv.1; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates for 60% chance of Haste",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.3, RCV Up Lv.3; \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates Special CT Speed Up Lv.1; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates for 70% chance of Haste",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.4, RCV Up Lv.4; \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates Special CT Speed Up Lv.2; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates for 80% chance of Haste",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.5, RCV Up Lv.5; \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates Special CT Speed Up Lv.3; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates for 90% chance of Haste",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.6, RCV Up Lv.6; \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates Special CT Speed Up Lv.4; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets \"Jaguar D. Saul\" and [Straw Hat Pirates] teammates for 100% chance of Haste"
+        ],
+        festSpecial: [
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (55 s); targets 3 enemies for Damage Over Time Lv.1 (55 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.2 (11 s), SPD Up Lv.2 (11 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.1 (11 s); targets enemies with Damage Over Time/Special Bind for 73% chance of Halve DEF (6 s), ATK x 3.2 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 6 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (60 s); targets 3 enemies for Damage Over Time Lv.1 (60 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.2 (12 s), SPD Up Lv.2 (12 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.1 (12 s); targets enemies with Damage Over Time/Special Bind for 76% chance of Halve DEF (7 s), ATK x 3.4 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 7 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (65 s); targets 3 enemies for Damage Over Time Lv.1 (65 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.2 (13 s), SPD Up Lv.2 (13 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.1 (13 s); targets enemies with Damage Over Time/Special Bind for 79% chance of Halve DEF (8 s), ATK x 3.6 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 8 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (70 s); targets 3 enemies for Damage Over Time Lv.1 (70 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.3 (14 s), SPD Up Lv.3 (14 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.2 (14 s); targets enemies with Damage Over Time/Special Bind for 82% chance of Halve DEF (9 s), ATK x 3.8 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 9 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (75 s); targets 3 enemies for Damage Over Time Lv.1 (75 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.3 (15 s), SPD Up Lv.3 (15 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.2 (15 s); targets enemies with Damage Over Time/Special Bind for 85% chance of Halve DEF (10 s), ATK x 4 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 10 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (80 s); targets 3 enemies for Damage Over Time Lv.1 (80 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.4 (16 s), SPD Up Lv.4 (16 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.3 (16 s); targets enemies with Damage Over Time/Special Bind for 88% chance of Halve DEF (11 s), ATK x 4.2 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 11 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (85 s); targets 3 enemies for Damage Over Time Lv.1 (85 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.4 (17 s), SPD Up Lv.4 (17 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.3 (17 s); targets enemies with Damage Over Time/Special Bind for 91% chance of Halve DEF (12 s), ATK x 4.4 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 12 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (90 s); targets 3 enemies for Damage Over Time Lv.1 (90 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.4 (18 s), SPD Up Lv.4 (18 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.3 (18 s); targets enemies with Damage Over Time/Special Bind for 94% chance of Halve DEF (13 s), ATK x 4.6 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 13 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (95 s); targets 3 enemies for Damage Over Time Lv.1 (95 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.5 (19 s), SPD Up Lv.5 (19 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.4 (19 s); targets enemies with Damage Over Time/Special Bind for 97% chance of Halve DEF (14 s), ATK x 4.8 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 14 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [PSY] [Straw Hat Pirates] teammates for Damage Over Time Lv.1 (100 s); targets 3 enemies for Damage Over Time Lv.1 (100 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.6 (20 s), SPD Up Lv.6 (20 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.5 (20 s); targets enemies with Damage Over Time/Special Bind for 100% chance of Halve DEF (15 s), ATK x 5 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 15 spread damage (damage on each enemy reduced based on number of total enemies)"
+            }
+        ],
+        festSuperSpecial: {
+            base: {
+                condition: "When remaining time is 40s or less",
+                description: "Targets 4 enemies for Damage Over Time Lv.1 (100 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.8 (30 s), SPD Up Lv.8 (30 s), RCV Up Lv.8 (30 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.6 (25 s); targets enemies with Damage Over Time/Special Bind for 100% chance of Halve Stats (20 s), ATK x 5.5 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 18 spread damage (damage on each enemy reduced based on number of total enemies)"
+            },
+            llbbase: {
+                condition: "When remaining time is 50s or less",
+                description: "Targets all enemies for Damage Over Time Lv.1 (100 s); targets [PSY]/Free Spirit class teammates for ATK Up Lv.10 (40 s), SPD Up Lv.10 (40 s), RCV Up Lv.10 (40 s); targets enemies with Paralysis/RCV Bind for DEF Down Lv.8 (30 s); targets enemies with Damage Over Time/Special Bind for 100% chance of Halve Stats (30 s), ATK x 6 damage; during Assault Rumble, targets enemies with Damage Over Time/RCV Bind for ATK x 20 spread damage (damage on each enemy reduced based on number of total enemies)"
+            }
+        }
+    },
+    4681: {//Nami
+        captain: "Reduces Special Cooldown of [DEX], Free Spirit and Striker characters by 2 turns at the start of the fight, boosts ATK of [Straw Hat Pirates], [Elbaph Arc] and [Homies] characters by 1.1x, boosts ATK of [DEX], Free Spirit and Striker characters by 5.25x, by 5.5x instead if they have a beneficial orb, boosts HP of [DEX], Free Spirit and Striker characters by 1.2x, makes [DEX] orbs beneficial for [DEX], Free Spirit and Striker characters, and recovers HP proportional to the number of enemies you defeated in this turn ✕ 50% crew's RCV at the end of the enemy turn. If there is a [STR] and [PSY] character in your crew, further boosts ATK of Free Spirit characters by 1.1x. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, allows HP Overfill up to 2x Max.",
+        special: "Reduces Burn duration by 7 turns. If this character is Captain or Friend Captain or your Captain is a [STR] or [PSY] character, boosts Base ATK of [DEX], Free Spirit and Striker characters by 1,750 for 3 turns, and reduces Special Cooldown of all characters by 2 turns; boosts Base ATK of [DEX], Free Spirit and Striker characters by 1,500 for 1 turn otherwise. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, boosts Advantageous Class Effect of Free Spirit and Striker characters by 1.75x for 1 turn, and increases boost effects of Orb Boost buffs by +0.5x.",
+        specialName: "Thunder Shark Tempo",
+        sailor: {
+            base: "Restores Special Cooldown of this character by 3 turns when it is rewinded.",
+            level1: "Boosts base ATK, HP and RCV of Free Spirit characters by 70, and makes [STR] orbs beneficial for Free Spirit characters."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 4 of the following, excluding supports and counting only 1 per unit: [Straw Hat Pirates], [Elbaph Arc], [Homies] characters",
+        superSpecial: "Recovers 40% of crew's Max HP, ignores Debuff Protection and inflicts all enemies with Weaken by 1.5x, by 1.875x instead if enemies are inflicted with Increase Damage Taken, for 1 turn, and transforms [DEX] characters into Super [DEX] characters.",
+        support: [
+            {
+                Characters: "[DEX] Free Spirit [Straw Hat Pirates] characters",
+                description: [
+                    "Once per adventure, when the supported character uses their special, reduces Burn duration by 1 turn, and boosts Base ATK of [DEX] and Free Spirit characters by 500 for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Burn duration by 1 turn, and boosts Base ATK of [DEX] and Free Spirit characters by 650 for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Burn duration by 1 turn, and boosts Base ATK of [DEX] and Free Spirit characters by 750 for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Burn duration by 1 turn, and boosts Base ATK of [DEX] and Free Spirit characters by 850 for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Burn duration by 2 turns, and boosts Base ATK of [DEX] and Free Spirit characters by 950 for 1 turn."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base RCV by 10",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Acquire Potential 1: No Healing",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 30",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 30",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 20",
+            "Acquire Potential 2: Pinch Healing",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 30",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 60",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Acquire Sailor Ability 2: Makes Free Spirit characters' [STR] slots have matching slot effects, and boosts their base stats by 70",
+            "Boosts base HP by 80",
+            "Boosts base RCV by 40",
+            "Boosts base ATK by 40",
+            "Boosts base HP by 80",
+            "Acquire Potential 3: Super Tandem Boost",
+            "LOCKED WITH KEY",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base HP by 200",
+            "Boosts base RCV by 30",
+            "Boosts base ATK by 100",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        lLimit: [
+            null,
+            null,
+            null,
+            null,
+            {
+                rSuperSpecial: true
+            }
+        ],
+        potential: [
+            {
+                Name: "No Healing",
+                description: [
+                    "Reduces No Healing duration by 1 turn",
+                    "Reduces No Healing duration by 2 turns",
+                    "Reduces No Healing duration by 3 turns",
+                    "Reduces No Healing duration by 4 turns",
+                    "Reduces No Healing duration by 5 turns"
+                ]
+            },
+            {
+                Name: "Pinch Healing",
+                description: [
+                    "If HP is below 10% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 20% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 30% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 40% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 50% at the start of the turn, recovers 2x this character's RCV at the end of the turn for each time you hit a PERFECT with this character"
+                ]
+            },
+            {
+                Name: "Super Tandem Boost",
+                description: [
+                    "Obtain Super Tandem Boost Lv.1",
+                    "Obtain Super Tandem Boost Lv.2",
+                    "Obtain Super Tandem Boost Lv.3",
+                    "Obtain Super Tandem Boost Lv.4",
+                    "Obtain Super Tandem Boost Lv.5"
+                ]
+            }
+        ],
+        superTandemBoost: {
+            characterCondition: [
+                "When a [Straw Hat Pirates], [Elbaph Arc] or [Homies] character performs Super Tandem",
+                "When a [Straw Hat Pirates], [Elbaph Arc] or [Homies] character performs Super Tandem",
+                "When a [Straw Hat Pirates], [Elbaph Arc] or [Homies] character performs Super Tandem",
+                "When a [Straw Hat Pirates], [Elbaph Arc] or [Homies] character performs Super Tandem",
+                "When a [Straw Hat Pirates], [Elbaph Arc] or [Homies] character performs Super Tandem"
+            ],
+            description: [
+                "Raises Boost Level of [Straw Hat Pirates], [Elbaph Arc] and [Homies] characters by 1 for 1 turn.",
+                "Raises Boost Level of [Straw Hat Pirates], [Elbaph Arc] and [Homies] characters by 2 for 1 turn.",
+                "Raises Boost Level of [Straw Hat Pirates], [Elbaph Arc] and [Homies] characters by 3 for 1 turn.",
+                "Raises Boost Level of [Straw Hat Pirates] and [Elbaph Arc] characters by 4 for 1 turn, and raises Boost Level of [Homies] characters by 5 for 1 turn.",
+                "Raises Boost Level of [Straw Hat Pirates] and [Elbaph Arc] characters by 5 for 1 turn, and raises Boost Level of [Homies] characters by 6 for 1 turn."
+            ]
+        },
+        festStats: {
+            def: 197,
+            spd: 143,
+            style: "DBF"
+        },
+        festAttackPattern: [
+            "Normal Attack",
+            "Heal Self Lv.2",
+            "Power Attack",
+            "Power Attack"
+        ],
+        festAttackTarget: "Targets closest enemies",
+        festResistance: "Completely evades Action Bind, reduce damage taken from [QCK] by 30％",
+        festAbility: [
+            "[DEX]/Free Spirit class and [Straw Hat Pirates] teammates HP Up Lv.2; if 4 or more [Straw Hat Pirates] characters are on the team, all enemies ATK Down Lv.3, DEF Down Lv.1; when remaining time is 50 s or less, all enemies DEF Down Lv.2",
+            "[DEX]/Free Spirit class and [Straw Hat Pirates] teammates HP Up Lv.3; if 4 or more [Straw Hat Pirates] characters are on the team, all enemies ATK Down Lv.4, DEF Down Lv.1; when remaining time is 50 s or less, all enemies DEF Down Lv.3",
+            "[DEX]/Free Spirit class and [Straw Hat Pirates] teammates HP Up Lv.4; if 4 or more [Straw Hat Pirates] characters are on the team, all enemies ATK Down Lv.5, DEF Down Lv.2; when remaining time is 50 s or less, all enemies DEF Down Lv.4",
+            "[DEX]/Free Spirit class and [Straw Hat Pirates] teammates HP Up Lv.5; if 4 or more [Straw Hat Pirates] characters are on the team, all enemies ATK Down Lv.6, DEF Down Lv.3; when remaining time is 50 s or less, all enemies DEF Down Lv.5",
+            "[DEX]/Free Spirit class and [Straw Hat Pirates] teammates HP Up Lv.6; if 4 or more [Straw Hat Pirates] characters are on the team, all enemies ATK Down Lv.7, DEF Down Lv.4; when remaining time is 50 s or less, all enemies DEF Down Lv.6"
+        ],
+        festSpecial: [
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (55 s); targets enemies with Damage Over Time/Paralysis for ATK x 5.5 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.2 (11 s), SPD Down Lv.2 (11 s), Special CT 6% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (55 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 2.2 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (60 s); targets enemies with Damage Over Time/Paralysis for ATK x 6 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.2 (12 s), SPD Down Lv.2 (12 s), Special CT 7% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (60 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 2.4 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (65 s); targets enemies with Damage Over Time/Paralysis for ATK x 6.5 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.2 (13 s), SPD Down Lv.2 (13 s), Special CT 8% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (65 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 2.6 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (70 s); targets enemies with Damage Over Time/Paralysis for ATK x 7 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.3 (14 s), SPD Down Lv.3 (14 s), Special CT 9% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (70 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 2.8 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (75 s); targets enemies with Damage Over Time/Paralysis for ATK x 7.5 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.3 (15 s), SPD Down Lv.3 (15 s), Special CT 10% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (75 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 3 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (80 s); targets enemies with Damage Over Time/Paralysis for ATK x 8 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.4 (16 s), SPD Down Lv.4 (16 s), Special CT 11% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (80 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 3.2 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (85 s); targets enemies with Damage Over Time/Paralysis for ATK x 8.5 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.4 (17 s), SPD Down Lv.4 (17 s), Special CT 12% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (85 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 3.4 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (90 s); targets enemies with Damage Over Time/Paralysis for ATK x 9 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.4 (18 s), SPD Down Lv.4 (18 s), Special CT 13% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (90 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 3.6 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (95 s); targets enemies with Damage Over Time/Paralysis for ATK x 9.5 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.5 (19 s), SPD Down Lv.5 (19 s), Special CT 14% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.1 (95 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 3.8 damage"
+            },
+            {
+                cooldown: 20,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time/Paralysis for ATK x 10 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.6 (20 s), SPD Down Lv.6 (20 s), Special CT 15% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.2 (100 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 4 damage"
+            }
+        ],
+        festSuperSpecial: {
+            base: {
+                condition: "When remaining time is 40s or less",
+                description: "Targets 4 enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time/Paralysis for ATK x 12 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.8 (30 s), SPD Down Lv.8 (30 s), DEF Down Lv.5 (30 s), Special CT 20% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.3 (100 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 4.5 damage"
+            },
+            llbbase: {
+                condition: "When remaining time is 50s or less",
+                description: "Targets all enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time/Paralysis for ATK x 15 spread damage (damage on each enemy reduced based on number of total enemies), ATK Down Lv.10 (40 s), SPD Down Lv.10 (40 s), DEF Down Lv.7 (40 s), Special CT 30% delay; targets enemies with Paralysis/Action Bind for Damage Over Time Lv.4 (100 s); during Assault Rumble, targets enemies with Damage Over Time/Action Bind for ATK x 5 damage"
+            }
+        }
+    },
+    4682: {//Usopp
+        captain: "Reduces Special Cooldown of [STR], Free Spirit and Shooter characters by 2 turns at the start of the fight, boosts ATK of [Straw Hat Pirates] and [Elbaph Arc] characters by 1.1x, boosts ATK of [STR], Free Spirit and Shooter characters by 5.25x, by 5.5x instead if they have a beneficial orb, boosts HP of [STR], Free Spirit and Shooter characters by 1.2x, makes [STR] orbs beneficial for [STR], Free Spirit and Shooter characters, and removes Blindness duration completely. If there is a [DEX] and [PSY] character in your crew, further boosts ATK of Free Spirit characters by 1.1x. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, deals 0x-500x character's ATK in typeless damage to one enemy at the end of each turn depending on how many PERFECTs scored that turn.",
+        special: "Changes all orbs, including [BLOCK] orbs, into matching orbs, and reduces Despair duration by 7 turns. If this character is Captain or Friend Captain or your Captain is a [DEX] or [PSY] character, boosts Orb Effects of [STR], Free Spirit and Shooter characters by 3.5x for 3 turns, and reduces enemies' Barrier duration by 3 turns; boosts Orb Effects of [STR], Free Spirit and Shooter characters by 3.25x for 1 turn otherwise. If your crew has 4+ [Straw Hat Pirates] or [Elbaph Arc] characters, increases Chain Tap Timing Bonus of [STR], Free Spirit and Shooter characters to +0.2x-0.7x for 1 turn depending on Tap Timing, and increases boost effects of Chain Lock buffs by +0.5x.",
+        specialNotes: "<b>GOOD:</b> +0.2, <b>GREAT:</b> +0.4, <b>PERFECT:</b> +0.7",
+        specialName: "Intruder-Sniping Skull Blast-Grass",
+        sailor: {
+            base: "Removes Blindness duration completely.",
+            level1: "Boosts base ATK, HP and RCV of Free Spirit characters by 70, and makes [PSY] orbs beneficial for Free Spirit characters."
+        },
+        superSpecialCriteria: "Can be launched as crewmate. Your crew must consist of any 4 of the following, excluding supports and counting only 1 per unit: [Straw Hat Pirates], [Elbaph Arc] characters",
+        superSpecial: "Allows all characters to perform Super Tandem with [STR] orbs for 2 turns, reduces enemies' [STR], [DEX] and [PSY] Resistance by -50% for 1 turn, and transforms [STR] characters into Super [STR] characters.",
+        support: [
+            {
+                Characters: "[STR] Free Spirit [Straw Hat Pirates] characters",
+                description: [
+                    "Once per adventure, when the supported character uses their special, reduces Despair duration by 1 turn, and boosts Orb Effects of [STR] and Free Spirit characters by 1.3x for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Despair duration by 1 turn, and boosts Orb Effects of [STR] and Free Spirit characters by 1.4x for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Despair duration by 1 turn, and boosts Orb Effects of [STR] and Free Spirit characters by 1.5x for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Despair duration by 1 turn, and boosts Orb Effects of [STR] and Free Spirit characters by 1.6x for 1 turn.",
+                    "Once per adventure, when the supported character uses their special, reduces Despair duration by 2 turns, and boosts Orb Effects of [STR] and Free Spirit characters by 1.75x for 1 turn."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base RCV by 10",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Acquire Potential 1: Pinch Healing",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 20",
+            "Boosts base HP by 30",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 30",
+            "Boosts base ATK by 10",
+            "Boosts base ATK by 20",
+            "Acquire Potential 2: Barrier Penetration",
+            "Reduce base Special Cooldown by 1 turn",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 30",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 50",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Acquire Sailor Ability 2: Makes Free Spirit characters' [PSY] slots have matching slot effects, and boosts their base stats by 70",
+            "Boosts base RCV by 40",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 40",
+            "Boosts base HP by 80",
+            "Acquire Potential 3: Super Tandem",
+            "LOCKED WITH KEY",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base RCV by 20",
+            "Boosts base HP by 150",
+            "Boosts base ATK by 50",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 200",
+            "Boosts base ATK by 100",
+            "Reduce base Special Cooldown by 1 turn"
+        ],
+        lLimit: [
+            null,
+            null,
+            null,
+            null,
+            {
+                rSuperSpecial: true
+            }
+        ],
+        potential: [
+            {
+                Name: "Pinch Healing",
+                description: [
+                    "If HP is below 10% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 20% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 30% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 40% at the start of the turn, recovers 1.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 50% at the start of the turn, recovers 2x this character's RCV at the end of the turn for each time you hit a PERFECT with this character"
+                ]
+            },
+            {
+                Name: "Barrier Penetration",
+                description: [
+                    "This character's normal attack will ignore barriers if HP is above 99% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 90% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 70% at the start of the turn",
+                    "This character's normal attack will ignore barriers if HP is above 50% at the start of the turn",
+                    "This character's normal attack will ignore barriers"
+                ]
+            },
+            {
+                Name: "Super Tandem",
+                description: [
+                    "Obtain Super Tandem Lv.1",
+                    "Obtain Super Tandem Lv.2",
+                    "Obtain Super Tandem Lv.3",
+                    "Obtain Super Tandem Lv.4",
+                    "Obtain Super Tandem Lv.5"
+                ]
+            }
+        ],
+        superTandem: {
+            characterCondition: [
+                "Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, Tony Tony Chopper, Nico Robin, Franky, Brook, Jinbe",
+                "Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, Tony Tony Chopper, Nico Robin, Franky, Brook, Jinbe",
+                "Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, Tony Tony Chopper, Nico Robin, Franky, Brook, Jinbe",
+                "Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, Tony Tony Chopper, Nico Robin, Franky, Brook, Jinbe",
+                "Your crew must consist of any 3 of the following, excluding supports and counting only 1 per unit: Monkey D. Luffy, Roronoa Zoro, Nami, Sanji, Tony Tony Chopper, Nico Robin, Franky, Brook, Jinbe"
+            ],
+            description: [
+                "Boosts Tandem ATK of [STR], [DEX] and [PSY] characters by 1.25x for 1 turn.",
+                "Boosts Tandem ATK of [STR], [DEX] and [PSY] characters by 1.5x for 1 turn.",
+                "Boosts Tandem ATK of [STR], [DEX] and [PSY] characters by 1.75x for 1 turn.",
+                "Boosts Tandem ATK of [STR], [DEX] and [PSY] characters by 2.0x for 1 turn, and increases Orb Effects of beneficial [STR], [DEX] and [PSY] orbs to 2.25x for 1 turn.",
+                "Boosts Tandem ATK of [STR], [DEX] and [PSY] characters by 2.25x for 1 turn, and increases Orb Effects of beneficial [STR], [DEX] and [PSY] orbs to 2.5x for 1 turn."
+            ]
+        },
+        festStats: {
+            def: 156,
+            spd: 172,
+            style: "SPT"
+        },
+        festAttackPattern: [
+            "Normal Attack",
+            "Power Attack",
+            "Heal Lv.1 (Small Range)",
+            "Power Attack"
+        ],
+        festAttackTarget: "Targets closest enemies",
+        festResistance: "Completely evades Action Bind, reduce damage taken from [DEX] by 30％",
+        festAbility: [
+            "[STR]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.2, SPD Up Lv.2; \"Yasopp\" and [Straw Hat Pirates] teammates DEF Up Lv.2; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, \"Yasopp\" and [Straw Hat Pirates] teammates Special CT 22% reduction",
+            "[STR]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.3, SPD Up Lv.3; \"Yasopp\" and [Straw Hat Pirates] teammates DEF Up Lv.3; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, \"Yasopp\" and [Straw Hat Pirates] teammates Special CT 24% reduction",
+            "[STR]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.4, SPD Up Lv.4; \"Yasopp\" and [Straw Hat Pirates] teammates DEF Up Lv.4; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, \"Yasopp\" and [Straw Hat Pirates] teammates Special CT 26% reduction",
+            "[STR]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.5, SPD Up Lv.5; \"Yasopp\" and [Straw Hat Pirates] teammates DEF Up Lv.5; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, \"Yasopp\" and [Straw Hat Pirates] teammates Special CT 28% reduction",
+            "[STR]/Free Spirit class and [Straw Hat Pirates] teammates ATK Up Lv.6, SPD Up Lv.6; \"Yasopp\" and [Straw Hat Pirates] teammates DEF Up Lv.6; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, \"Yasopp\" and [Straw Hat Pirates] teammates Special CT 30% reduction"
+        ],
+        festSpecial: [
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (55 s); targets enemies with Damage Over Time for 73% chance of Paralysis (6 s); targets enemies with Paralysis for DEF Down Lv.2 (11 s), ATK x 1 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 11% reduction; targets 1 teammate with high current Special CT for 73% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 6 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (60 s); targets enemies with Damage Over Time for 76% chance of Paralysis (7 s); targets enemies with Paralysis for DEF Down Lv.2 (12 s), ATK x 1.2 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 12% reduction; targets 1 teammate with high current Special CT for 76% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 7 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (65 s); targets enemies with Damage Over Time for 79% chance of Paralysis (8 s); targets enemies with Paralysis for DEF Down Lv.2 (13 s), ATK x 1.4 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 13% reduction; targets 1 teammate with high current Special CT for 79% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 8 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (70 s); targets enemies with Damage Over Time for 82% chance of Paralysis (9 s); targets enemies with Paralysis for DEF Down Lv.3 (14 s), ATK x 1.6 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 14% reduction; targets 1 teammate with high current Special CT for 82% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 9 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (75 s); targets enemies with Damage Over Time for 85% chance of Paralysis (10 s); targets enemies with Paralysis for DEF Down Lv.3 (15 s), ATK x 1.8 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 15% reduction; targets 1 teammate with high current Special CT for 85% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 10 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (80 s); targets enemies with Damage Over Time for 88% chance of Paralysis (11 s); targets enemies with Paralysis for DEF Down Lv.4 (16 s), ATK x 2 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 16% reduction; targets 1 teammate with high current Special CT for 88% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 11 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (85 s); targets enemies with Damage Over Time for 91% chance of Paralysis (12 s); targets enemies with Paralysis for DEF Down Lv.4 (17 s), ATK x 2.2 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 17% reduction; targets 1 teammate with high current Special CT for 91% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 12 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (90 s); targets enemies with Damage Over Time for 94% chance of Paralysis (13 s); targets enemies with Paralysis for DEF Down Lv.4 (18 s), ATK x 2.4 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 18% reduction; targets 1 teammate with high current Special CT for 94% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 13 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (95 s); targets enemies with Damage Over Time for 97% chance of Paralysis (14 s); targets enemies with Paralysis for DEF Down Lv.5 (19 s), ATK x 2.6 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 19% reduction; targets 1 teammate with high current Special CT for 97% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 14 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            {
+                cooldown: 25,
+                description: "Targets 3 enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time for 100% chance of Paralysis (15 s); targets enemies with Paralysis for DEF Down Lv.6 (20 s), ATK x 3 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets (not including self) [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 20% reduction; targets 1 teammate with high current Special CT for 100% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 15 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            }
+        ],
+        festSuperSpecial: {
+            base: {
+                condition: "When remaining time is 40s or less",
+                description: "Targets 4 enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time for 100% chance of Paralysis (20 s); targets enemies with Paralysis for DEF Down Lv.7 (25 s), ATK x 3.5 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 25% reduction; targets 2 teammates with high current Special CT for 100% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 17 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            },
+            llbbase: {
+                condition: "When remaining time is 50s or less",
+                description: "Targets all enemies for Damage Over Time Lv.1 (100 s); targets enemies with Damage Over Time for 100% chance of Paralysis (30 s); targets enemies with Paralysis for DEF Down Lv.8 (30 s), ATK x 4 damage; if 4 or more [Straw Hat Pirates] characters or \"Yasopp\" is on the team, targets [Straw Hat Pirates] and \"Yasopp\" teammates for Special CT 30% reduction; targets 2 teammates with high current Special CT for 100% chance of Haste; during Assault Rumble, targets enemies with Damage Over Time/Paralysis for ATK x 20 spread damage (damage on each enemy reduced based on number of total enemies); if \"Yasopp\" is on the team, switches character with 1st sub character"
+            }
+        }
+    },
+    4683: {//Ronja
+        support: [
+            {
+                Characters: "[PSY] Free Spirit [Elbaph Arc] characters",
+                description: [
+                    "Adds 1% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains an Increased Defense buff, reduces enemies' Increased Defense duration by 1 turn. <b>[AUTO+]</b> When an enemy has a Threshold Damage Reduction buff or when you reach the final stage, activates supported character's Special.",
+                    "Adds 3% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains an Increased Defense buff, reduces enemies' Increased Defense duration by 1 turn. <b>[AUTO+]</b> When an enemy has a Threshold Damage Reduction buff or when you reach the final stage, activates supported character's Special.",
+                    "Adds 5% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains an Increased Defense buff, reduces enemies' Increased Defense duration by 2 turns. <b>[AUTO+]</b> When an enemy has a Threshold Damage Reduction buff or when you reach the final stage, activates supported character's Special.",
+                    "Adds 7% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains an Increased Defense buff, reduces enemies' Increased Defense duration by 2 turns. <b>[AUTO+]</b> When an enemy has a Threshold Damage Reduction buff or when you reach the final stage, activates supported character's Special.",
+                    "Adds 10% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. Once per adventure, when the enemy gains an Increased Defense buff, reduces enemies' Increased Defense duration by 3 turns. <b>[AUTO+]</b> When an enemy has a Threshold Damage Reduction buff or when you reach the final stage, activates supported character's Special."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base ATK by 20",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 50",
+            "Boosts base HP by 50",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 80",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 100",
+            "Boosts base RCV by 40",
+            "Boosts base HP by 100",
+            "Boosts base ATK by 50"
+        ],
+        festStats: {
+            def: 50,
+            spd: 100,
+            style: "BAL"
+        },
+        festAttackPattern: [
+            "Normal Attack"
+        ],
+        festAttackTarget: "Targets closest enemies"
+    },
+    4684: {//Saul
+        special: "Reduces enemies' Threshold Damage Reduction duration by 5 turns, and reduces Special Bind duration by 5 turns. If your crew has 4+ [Navy], [Elbaph Arc] or [Giant] characters, boosts ATK of [PSY] and Free Spirit characters by 2.25x for 3 turns. If your crew has Nico Robin as a member or supporting this character, after 1 turn, ignores Debuff Protection and inflicts all enemies with Increase Damage Taken by 1.75x for 1 turn. During Pirate King Adventures, when facing a [Holy Knights] or [Celestial Dragon] Mid Boss enemy, 4+ [Elbaph Arc] characters are on the crew, and enemies Threshold Damage Reduction and Increased Defense status has been completely removed since last enemy action, launches the following effect: deals 15,000,000 Fixed True damage, ignoring Normal Attack Only, to all enemies; if at least 1 enemy is defeated, this effect will not trigger enemies' defeat or interrupt actions.",
+        specialNotes: "The enemy must start with both Threshold Damage Reduction and Increased Defense for the damage effect to be activated.",
+        specialName: "Shield to Stop the Students",
+        sailor: {
+            base: "This character cannot be Blown Away, and reduces Special Bind duration by 5 turns on this character.",
+            level1: "Boosts base RCV of [PSY] and Free Spirit characters by 100."
+        },
+        support: [
+            {
+                Characters: "Free Spirit [Elbaph Arc] characters",
+                description: [
+                    "Adds 1% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When an enemy inflicts you with Bind or when you reach the final stage, activates supported character's Special.",
+                    "Adds 2% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When an enemy inflicts you with Bind or when you reach the final stage, activates supported character's Special.",
+                    "Adds 3% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When an enemy inflicts you with Bind or when you reach the final stage, activates supported character's Special.",
+                    "Adds 4% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When an enemy inflicts you with Bind or when you reach the final stage, activates supported character's Special.",
+                    "Adds 6% of this character's base ATK, HP and RCV to the supported character's base ATK, HP and RCV. <b>[AUTO+]</b> When an enemy inflicts you with Bind or when you reach the final stage, activates supported character's Special."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base RCV by 10",
+            "Boosts base HP by 60",
+            "Boosts base RCV by 10",
+            "Acquire Potential 1: No Healing",
+            "Boosts base ATK by 30",
+            "Boosts base HP by 60",
+            "Boosts base ATK by 30",
+            "Acquire 1 additional Socket slot",
+            "Boosts base RCV by 10",
+            "Boosts base ATK by 40",
+            "Boosts base RCV by 20",
+            "Acquire Sailor Ability 2: Boosts [PSY] and Free Spirit characters' base RCV by 100",
+            "Boosts base HP by 80",
+            "Reduce base Special Cooldown by 1 turn",
+            "Acquire Potential 2: Pinch Healing"
+        ],
+        potential: [
+            {
+                Name: "No Healing",
+                description: [
+                    "Reduces No Healing duration by 1 turn",
+                    "Reduces No Healing duration by 2 turns",
+                    "Reduces No Healing duration by 3 turns",
+                    "Reduces No Healing duration by 4 turns",
+                    "Reduces No Healing duration by 5 turns"
+                ]
+            },
+            {
+                Name: "Pinch Healing",
+                description: [
+                    "If HP is below 10% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 20% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 30% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 40% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 50% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character"
+                ]
+            }
+        ],
+        festStats: {
+            def: 305,
+            spd: 121,
+            style: "DEF"
+        },
+        festAttackPattern: [
+            "Normal Attack",
+            "Normal Attack",
+            "Power Attack",
+            "Heal Self Lv.2"
+        ],
+        festAttackTarget: "Targets closest enemies",
+        festResistance: "Completely evades Action Bind, reduce damage taken from [INT] by 20%",
+        festAbility: [
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] [Giant] teammates RCV Up Lv.2, DEF Up Lv.1; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets [Straw Hat Pirates] [Giant] teammates for RCV x 1 healing; during Assault Rumble, self HP Up Lv.4, Special CT Speed Up Lv.1; during Assault Rumble, if 5 or more [Straw Hat Pirates] characters are on the team, self DEF Up Lv.2, Special CT Speed Up Lv.2",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] [Giant] teammates RCV Up Lv.3, DEF Up Lv.1; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets [Straw Hat Pirates] [Giant] teammates for RCV x 2 healing; during Assault Rumble, self HP Up Lv.5, Special CT Speed Up Lv.1; during Assault Rumble, if 5 or more [Straw Hat Pirates] characters are on the team, self DEF Up Lv.3, Special CT Speed Up Lv.3",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] [Giant] teammates RCV Up Lv.4, DEF Up Lv.2; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets [Straw Hat Pirates] [Giant] teammates for RCV x 3 healing; during Assault Rumble, self HP Up Lv.6, Special CT Speed Up Lv.2; during Assault Rumble, if 5 or more [Straw Hat Pirates] characters are on the team, self DEF Up Lv.4, Special CT Speed Up Lv.4",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] [Giant] teammates RCV Up Lv.5, DEF Up Lv.2; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets [Straw Hat Pirates] [Giant] teammates for RCV x 4 healing; during Assault Rumble, self HP Up Lv.7, Special CT Speed Up Lv.3; during Assault Rumble, if 5 or more [Straw Hat Pirates] characters are on the team, self DEF Up Lv.5, Special CT Speed Up Lv.5",
+            "[PSY]/Free Spirit class and [Straw Hat Pirates] [Giant] teammates RCV Up Lv.6, DEF Up Lv.3; when remaining time becomes 50 s or less, or when appearing on the field when remaining time is 50 s or less, targets [Straw Hat Pirates] [Giant] teammates for RCV x 5 healing; during Assault Rumble, self HP Up Lv.8, Special CT Speed Up Lv.4; during Assault Rumble, if 5 or more [Straw Hat Pirates] characters are on the team, self DEF Up Lv.6, Special CT Speed Up Lv.6"
+        ],
+        festSpecial: [
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 2.3 damage; targets [PSY]/Free Spirit class teammates for RCV x 1.2 healing, DEF Up Lv.2 (11 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.1 (11 s); during Assault Rumble, targets teammates with Damage Over Time for 60% chance to evade Damage Over Time (12 s), 200 HP per interval healing (11 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 2.6 damage; targets [PSY]/Free Spirit class teammates for RCV x 1.4 healing, DEF Up Lv.2 (12 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.1 (12 s); during Assault Rumble, targets teammates with Damage Over Time for 64% chance to evade Damage Over Time (14 s), 230 HP per interval healing (12 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 2.9 damage; targets [PSY]/Free Spirit class teammates for RCV x 1.6 healing, DEF Up Lv.2 (13 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.1 (13 s); during Assault Rumble, targets teammates with Damage Over Time for 68% chance to evade Damage Over Time (16 s), 260 HP per interval healing (13 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 3.2 damage; targets [PSY]/Free Spirit class teammates for RCV x 1.8 healing, DEF Up Lv.3 (14 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.1 (14 s); during Assault Rumble, targets teammates with Damage Over Time for 72% chance to evade Damage Over Time (18 s), 290 HP per interval healing (14 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 3.5 damage; targets [PSY]/Free Spirit class teammates for RCV x 2 healing, DEF Up Lv.3 (15 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.2 (15 s); during Assault Rumble, targets teammates with Damage Over Time for 76% chance to evade Damage Over Time (20 s), 320 HP per interval healing (15 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 3.8 damage; targets [PSY]/Free Spirit class teammates for RCV x 2.2 healing, DEF Up Lv.4 (16 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.2 (16 s); during Assault Rumble, targets teammates with Damage Over Time for 80% chance to evade Damage Over Time (22 s), 350 HP per interval healing (16 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 4.1 damage; targets [PSY]/Free Spirit class teammates for RCV x 2.4 healing, DEF Up Lv.4 (17 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.2 (17 s); during Assault Rumble, targets teammates with Damage Over Time for 84% chance to evade Damage Over Time (24 s), 380 HP per interval healing (17 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 4.4 damage; targets [PSY]/Free Spirit class teammates for RCV x 2.6 healing, DEF Up Lv.4 (18 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.3 (18 s); during Assault Rumble, targets teammates with Damage Over Time for 88% chance to evade Damage Over Time (26 s), 410 HP per interval healing (18 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 4.7 damage; targets [PSY]/Free Spirit class teammates for RCV x 2.8 healing, DEF Up Lv.5 (19 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.3 (19 s); during Assault Rumble, targets teammates with Damage Over Time for 92% chance to evade Damage Over Time (28 s), 440 HP per interval healing (19 s)"
+            },
+            {
+                cooldown: 30,
+                description: "When remaining HP is 80% or above, targets 3 enemies for ATK x 5 damage; targets [PSY]/Free Spirit class teammates for RCV x 3 healing, DEF Up Lv.6 (20 s); targets [Straw Hat Pirates] [Giant] teammates for Shield Lv.4 (20 s); during Assault Rumble, targets teammates with Damage Over Time for 100% chance to evade Damage Over Time (30 s), 500 HP per interval healing (20 s)"
+            }
+        ]
+    },
+    4685: {//5* PKA Gunko
+        special: "Reduces Paralysis duration by 2 turns, and reduces enemies' Resilience duration by 2 turns. If your crew has Status ATK Boost when the special is activated, increases boost effects of Status ATK Boost buffs by +0.25x, and delays all enemies by 1 turn; boosts ATK against delayed enemies by 2.5x for 1 turn otherwise. If your crew has 5+ [World Government], [Holy Knights], [Elbaph Arc], [Celestial Dragon] or [Paramythia-type] characters, reduces enemies' Free Spirit and Striker Resistance by -5% for 1 turn.",
+        specialName: "Aloe Aimed at the Children",
+        sailor: {
+            base: "Boosts base ATK, HP and RCV of Striker characters by 100.",
+            level1: "Makes [DEX] orbs beneficial for all characters."
+        },
+        support: [
+            {
+                Characters: "Striker [Elbaph Arc] characters",
+                description: [
+                    "Adds 3% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 4% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 5% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 6% of this character's base ATK to the supported character's base ATK.",
+                    "Adds 8% of this character's base ATK to the supported character's base ATK. <b>[AUTO+]</b> When you reach the 5th stage, activates supported character's Super Effect. When you reach the final stage, activates supported character's Special."
+                ]
+            }
+        ],
+        limit: [
+            "Boosts base HP by 20",
+            "Boosts base ATK by 10",
+            "Boosts base HP by 40",
+            "Acquire Potential 1: No Healing",
+            "Boosts base RCV by 10",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 20",
+            "Boosts base HP by 60",
+            "Acquire Potential 2: Pinch Healing",
+            "Acquire 1 additional Socket slot",
+            "Boosts base ATK by 30",
+            "Boosts base ATK by 40",
+            "Boosts base HP by 80",
+            "Boosts base RCV by 20",
+            "Reduce base Special Cooldown by 1 turn",
+            "LOCKED WITH KEY",
+            "Boosts base RCV by 10",
+            "Boosts base RCV by 20",
+            "Boosts base ATK by 100",
+            "Boosts base HP by 200",
+            "Boosts base RCV by 20",
+            "Acquire Potential 3: Double Special Activation",
+            "Boosts base HP by 300",
+            "Boosts base ATK by 100",
+            "Acquire Sailor Ability 2: Makes crew's [DEX] slots have matching slot effects"
+        ],
+        potential: [
+            {
+                Name: "No Healing",
+                description: [
+                    "Reduces No Healing duration by 1 turn",
+                    "Reduces No Healing duration by 2 turns",
+                    "Reduces No Healing duration by 3 turns",
+                    "Reduces No Healing duration by 4 turns",
+                    "Reduces No Healing duration by 5 turns"
+                ]
+            },
+            {
+                Name: "Pinch Healing",
+                description: [
+                    "If HP is below 10% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 20% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 30% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 40% at the start of the turn, recovers 0.5x this character's RCV at the end of the turn for each time you hit a PERFECT with this character",
+                    "If HP is below 50% at the start of the turn, recovers 1x this character's RCV at the end of the turn for each time you hit a PERFECT with this character"
+                ]
+            },
+            {
+                Name: "Double Special Activation",
+                description: [
+                    "Once per adventure, reduces Special Cooldown of this character by 1 turn after the first time this special is used",
+                    "Once per adventure, reduces Special Cooldown of this character by 2 turns after the first time this special is used",
+                    "Once per adventure, reduces Special Cooldown of this character by 3 turns after the first time this special is used",
+                    "Once per adventure, reduces Special Cooldown of this character by 5 turns after the first time this special is used",
+                    "Once per adventure, reduces Special Cooldown of this character completely after the first time this special is used"
+                ]
+            }
+        ],
+        festStats: {
+            def: 131,
+            spd: 157,
+            style: "RCV"
+        },
+        festAttackPattern: [
+            "Normal Attack",
+            "Heal Lv.2 (Medium Range)",
+            "Normal Attack",
+            "Heal Lv.2 (Small Range)"
+        ],
+        festAttackTarget: "Targets closest enemies",
+        festResistance: "60% chance to evade Special Bind",
+        festAbility: [
+            "[DEX] and [Holy Knights] teammates HP Up Lv.1, SPD Up Lv.1; after receiving healing, up to 10 times [Holy Knights] teammates Special CT 1% reduction; [QCK] enemies Special CT 1% delay",
+            "[DEX] and [Holy Knights] teammates HP Up Lv.2, SPD Up Lv.2; after receiving healing, up to 10 times [Holy Knights] teammates Special CT 1.5% reduction; [QCK] enemies Special CT 1.5% delay",
+            "[DEX] and [Holy Knights] teammates HP Up Lv.3, SPD Up Lv.3; after receiving healing, up to 10 times [Holy Knights] teammates Special CT 2% reduction; [QCK] enemies Special CT 2% delay",
+            "[DEX] and [Holy Knights] teammates HP Up Lv.4, SPD Up Lv.4; after receiving healing, up to 10 times [Holy Knights] teammates Special CT 2.5% reduction; [QCK] enemies Special CT 2.5% delay",
+            "[DEX] and [Holy Knights] teammates HP Up Lv.5, SPD Up Lv.5; after receiving healing, up to 10 times [Holy Knights] teammates Special CT 3% reduction; [QCK] enemies Special CT 3% delay"
+        ],
+        festSpecial: [
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 0.6 healing, 120 HP per interval healing (5 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 3% and reflect x 0.5 the damage reduced (5 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.11 the damage reduced (5 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 0.7 healing, 140 HP per interval healing (6 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 6% and reflect x 0.5 the damage reduced (6 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.12 the damage reduced (6 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 0.8 healing, 160 HP per interval healing (6 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 9% and reflect x 0.5 the damage reduced (6 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.13 the damage reduced (6 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 0.9 healing, 180 HP per interval healing (7 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 12% and reflect x 0.5 the damage reduced (7 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.14 the damage reduced (7 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1 healing, 200 HP per interval healing (7 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 15% and reflect x 0.5 the damage reduced (7 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.15 the damage reduced (7 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1.1 healing, 220 HP per interval healing (8 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 18% and reflect x 0.5 the damage reduced (8 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.16 the damage reduced (8 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1.2 healing, 240 HP per interval healing (8 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 21% and reflect x 0.5 the damage reduced (8 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.17 the damage reduced (8 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1.3 healing, 260 HP per interval healing (9 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 24% and reflect x 0.5 the damage reduced (9 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.18 the damage reduced (9 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1.4 healing, 280 HP per interval healing (9 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 27% and reflect x 0.5 the damage reduced (9 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.19 the damage reduced (9 s)"
+            },
+            {
+                cooldown: 28,
+                description: "Targets [DEX] and [Holy Knights] teammates for RCV x 1.5 healing, 300 HP per interval healing (10 s); if there are 5 or more [QCK] enemies, targets (not including self) [DEX] and [Holy Knights] teammates for Damage Reflect status to reduce damage by 30% and reflect x 0.5 the damage reduced (10 s); targets self for Damage Reflect status to reduce damage by 50% and reflect x 0.2 the damage reduced (10 s)"
             }
         ]
     },
