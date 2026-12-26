@@ -3730,6 +3730,16 @@ window.drops = {
             'Defeat Level Rewards': [ 4685 ],
         },
 
+        {
+            name: 'Rayleigh',
+            dropID: 'pka42',
+            thumb: 4706,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Defeat Level Rewards': [ 4706 ],
+        },
+
     ],
 
 
@@ -7877,6 +7887,16 @@ window.drops = {
             'Calm Sea': [ "4670-skull" ],
         },
 
+        {
+            name: 'Saintess Gunko',
+            dropID: 'treasuremap111',
+            thumb: 4686,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Calm Sea': [ "4686-skull" ],
+        },
+
     ],
 
     
@@ -8930,6 +8950,16 @@ window.drops = {
             nakama: null,
             gamewith: null,
             'Kizuna Exchange': [ "4672-skull", "4679-skull" ]
+        },
+
+        {
+            name: 'Shirahoshi & Mansherry',
+            dropID: 'kizuna87',
+            thumb: 4694,
+            global: true,
+            nakama: null,
+            gamewith: null,
+            'Kizuna Exchange': [ "4694-skull" ]
         },
 
     ],
@@ -10153,6 +10183,13 @@ window.drops = {
         {
             name: 'VS Holy Knights Blitz Battle!',
             thumb: 4611,
+            global: true,
+            nakama: null,
+        },
+
+        {
+            name: 'Warriors of Elbaph VS Holy Knights Blitz Battle!',
+            thumb: 4701,
             global: true,
             nakama: null,
         },

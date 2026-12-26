@@ -6227,9 +6227,17 @@ window.evolutions = {
         evolution: 4679,
         evolvers: [ "4679-skull", "4679-skull", "4679-skull", "skullQCK", "skullDEX" ]
     },
-    // 4685: {
-    //     evolution: 4686,
-    //     evolvers: [ "4686-skull", "4686-skull", "4686-skull", "4686-skull", "4686-skull" ]
+    4685: {
+        evolution: 4686,
+        evolvers: [ "4686-skull", "4686-skull", "4686-skull", "4686-skull", "4686-skull" ]
+    },
+    2603: {
+        evolution: 4694,
+        evolvers: [ "4694-skull", "4694-skull", "4694-skull", "skullINT", "skullPSY" ]
+    },
+    // 4706: {
+    //     evolution: 4707,
+    //     evolvers: [ "4707-skull", "4707-skull", "4707-skull", "4707-skull", "4707-skull" ]
     // },
     // break
     5013: {
